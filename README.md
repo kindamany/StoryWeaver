@@ -21,3 +21,5 @@ Older builds and checksums are on the [Releases page](https://github.com/kindama
 - Backups and exports are saved to `Documents/StoryWeaver/`. Keep copies there, because uninstalling the app erases its internal storage.
 - To update, install the newer APK over the old one. Your work is kept.
 - 
+## Update on Dec 28, 2026
+This update added a Research and Citation menu to the app. You must click to add the Citations to your saves. 
