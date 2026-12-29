@@ -29,3 +29,6 @@ Open the file in Chrome, Edge, or Firefox. Keep it in the same place afterward, 
 - To update the Android app, install the newer APK over the old one. Your work is kept.
 
 Older builds and checksums are on the [Releases page](https://github.com/kindamany/StoryWeaver/releases).
+
+## Important
+Confirmed working on Android 10+ and should work on Android 8 or 9. It is unlikely to work well without heavy modification on Android 7 and older.
